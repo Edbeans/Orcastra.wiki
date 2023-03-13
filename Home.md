@@ -4,7 +4,7 @@ Welcome to the Orcastra Wiki!
 
 [Orcastra Live]()
 
-+ [Background and Overview]
++ [Background and Overview](https://github.com/Edbeans/Orcastra/wiki/Background-and-Overview)
 + [Functionality and MVP](https://github.com/Edbeans/Orcastra/wiki/Functionalities-and-MVP)
 + [Technologies and Technical Challenges]
 + [Group Members and Work Breakdown]
